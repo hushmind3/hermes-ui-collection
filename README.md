@@ -1,10 +1,5 @@
 # Hermes UI Collection
 
-![Hermes UI Collection — 소스 구성도](docs/media/source-map.svg)
-
-> **소스 구성도:** [원본 코드](https://github.com/hushmind3/hermes-ui-collection/blob/274b3c29a64033cb91e4ea0de83afdbe49dc12ec/src/dashboard.tsx)를 기반으로 작성했습니다. 실제 실행 화면이나 기능 동작을 검증한 스크린샷이 아닙니다.
-
-
 Hermes Desktop의 **화면 전체**를 바꾸는 UI 전용 테마 플러그인입니다. 백엔드·게이트웨이·모델·기억·스킬은 건드리지 않습니다.
 
 ## 테마
